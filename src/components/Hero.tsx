@@ -4,7 +4,7 @@ function Hero() {
   return (
     <section id="topo" className="mx-auto max-w-3xl px-6 pt-20 pb-16 sm:pt-28 sm:pb-24">
       <p className="text-sm font-medium text-stone-500 dark:text-stone-400">
-        Bernardo Madeira — Desenvolvedor Full Stack Pleno/Sênior
+        Bernardo Madeira — Desenvolvedor Full Stack Pleno
       </p>
       <h1 className="mt-3 text-4xl font-semibold tracking-tight text-stone-900 sm:text-5xl dark:text-stone-50">
         Especialista em Soluções Web e Integração de Sistemas.
