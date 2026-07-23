@@ -33,7 +33,7 @@ function Skills() {
         ))}
       </ul>
       <p className="mt-6 max-w-xl text-sm leading-relaxed text-stone-600 dark:text-stone-400">
-        Domínio do ciclo completo de desenvolvimento de software, da concepção da solução à entrega em produção, com foco em qualidade, desempenho e confiabilidade.
+        Desenvolvimento Full Stack, arquitetura de software, integração de sistemas, APIs REST, modelagem de banco de dados, boas práticas de código e manutenção de sistemas legados.
       </p>
     </section>
   )
