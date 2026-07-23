@@ -1,0 +1,20 @@
+<svg width="680" height="420" viewBox="0 0 680 420" xmlns="http://www.w3.org/2000/svg" role="img">
+<title>Logo BM - Bernardo Madeira</title>
+<desc>Monograma minimalista com as letras B e M dentro de um badge quadrado arredondado, flanqueado por colchetes de código, em tom escuro com acento azul.</desc>
+<style>
+.bg{fill:#14161a}
+.accent{fill:none;stroke:#3b82f6;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+.mono{font-family:'SF Mono','Fira Code',monospace;font-weight:600;fill:#f5f5f4}
+.sub{font-family:'SF Mono','Fira Code',monospace;font-weight:500;fill:#3b82f6}
+</style>
+
+<rect x="230" y="60" width="220" height="220" rx="28" class="bg"/>
+
+<path d="M 268 130 L 250 170 L 268 210" class="accent"/>
+<path d="M 412 130 L 430 170 L 412 210" class="accent"/>
+
+<text x="340" y="195" font-size="88" text-anchor="middle" class="mono">BM</text>
+
+<text x="340" y="335" font-size="22" text-anchor="middle" class="mono" style="fill:#f5f5f4">Bernardo Madeira</text>
+<text x="340" y="365" font-size="15" text-anchor="middle" class="sub">desenvolvedor full stack</text>
+</svg>
